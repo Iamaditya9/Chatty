@@ -25,6 +25,8 @@
 
 ## 📖 About The Project
 
+Built by Aditya Yadav and Arindam Sengupta, based on Burak's MIT-licensed chat app.
+
 **Chatty** is not just another messaging app; it's a full-duplex communication suite. While most chat apps handle text, Chatty bridges the gap by integrating **Peer-to-Peer (P2P) Video and Voice calling** directly into the browser.
 
 By leveraging **WebRTC** for streams and **Socket.io** for signaling, this application ensures near-zero latency communication. It also solves the challenge of heavy media storage by integrating **Cloudinary** for seamless image and file sharing.
